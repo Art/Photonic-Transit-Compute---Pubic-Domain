@@ -1,4 +1,4 @@
-# Photonic-Transit-Compute---Pubic-Domain
+# Photonic-Transit-Compute---Public-Domain
 Public domain dedication of a bit-sliced binary photonic compute architecture using replicated MZIs for in-transit HBM-interfaced multiplication. CC0 – no rights reserved.
 
 CC0 1.0 Universal – No Rights Reserved  
